@@ -1,0 +1,10 @@
+#!/usr/bin/env php
+<?php
+
+declare(strict_types=1);
+
+$autoload = $_composer_autoload_path ?? dirname(__DIR__) . '/vendor/autoload.php';
+
+require $autoload;
+
+exit((new FFCli\Application(getcwd() ?: dirname(__DIR__)))->run($argv));

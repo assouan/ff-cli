@@ -1,0 +1,19 @@
+{
+    "name": "assouan/ff-cli",
+    "description": "CLI application for the FF code generator.",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": ">=8.5",
+        "ext-json": "*",
+        "assouan/ff": "^0.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "FFCli\\": "src/FFCli/"
+        }
+    },
+    "bin": [
+        "bin/ff"
+    ]
+}
